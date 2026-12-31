@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acadamic — A better way to learn</title>
+  <meta name="description" content="Build lasting knowledge with thoughtfully designed courses, practical assessments, and a clear path to your goals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Acadamic home">
+      <span class="brand-symbol">A<span></span></span>
+      <span class="brand-name">Acadamic</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="#top"><span>01</span>Overview</a>
+      <a href="#about"><span>02</span>About</a>
+      <a href="#courses"><span>03</span>Courses</a>
+      <a href="#quiz"><span>04</span>Quiz</a>
+    </nav>
+    <a class="topbar-action" href="#courses">Explore <b>↗</b></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-index">01 / 04</div>
+      <div class="hero-copy">
+        <p class="overline">A better kind of learning</p>
+        <h1>Learn with<br><em>intention.</em></h1>
+        <p class="hero-summary">Build knowledge that lasts. Thoughtfully designed courses, practical assessments, and a clear path to the goals that matter to you.</p>
+        <div class="hero-actions">
+          <a class="action-primary" href="#courses">Explore courses <span>→</span></a>
+          <a class="text-action" href="#quiz">Take an assessment <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="Illustration of an open book in an arched library window">
+        <div class="star-field" aria-hidden="true"></div>
+        <svg class="library-illustration" viewBox="0 0 600 660" role="img" aria-label="An open book beneath an arched library window">
+          <defs>
+            <linearGradient id="windowGlow" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#536d59"/>
+              <stop offset="1" stop-color="#24463a"/>
+            </linearGradient>
+            <linearGradient id="leftPage" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff9eb"/>
+              <stop offset="1" stop-color="#d8ccb2"/>
+            </linearGradient>
+            <linearGradient id="rightPage" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#eee4ce"/>
+              <stop offset="1" stop-color="#c7b999"/>
+            </linearGradient>
+            <filter id="bookShadow" x="-30%" y="-30%" width="160%" height="180%">
+              <feDropShadow dx="0" dy="16" stdDeviation="13" flood-color="#071a12" flood-opacity=".42"/>
+            </filter>
+          </defs>
+          <path d="M111 567V239a189 189 0 0 1 378 0v328" fill="url(#windowGlow)" stroke="#c9b78e" stroke-opacity=".62" stroke-width="2"/>
+          <path d="M132 566V244a168 168 0 0 1 336 0v322" fill="none" stroke="#dfd0ad" stroke-opacity=".26"/>
+          <path d="M300 55v385M134 246h332" fill="none" stroke="#dfd0ad" stroke-opacity=".15" stroke-width="2"/>
+          <circle cx="300" cy="225" r="91" fill="#d6c49c" fill-opacity=".08"/>
+          <path d="M300 306c-34-61-81-84-112-85 4 42 36 79 112 107m1-22c27-62 67-91 103-96-2 46-30 81-104 116" fill="none" stroke="#d1bd91" stroke-opacity=".65" stroke-width="2"/>
+          <path d="M300 329c-22-38-46-55-70-63m71 54c20-44 45-65 75-75" fill="none" stroke="#d1bd91" stroke-opacity=".5" stroke-width="1.5"/>
+          <path d="M214 252c-27-1-43-19-44-40 25 0 42 14 44 40Zm30 24c-25 8-45-4-53-23 23-8 43-1 53 23Zm-15-54c-8-23 2-42 21-51 8 22 1 41-21 51Zm91-10c4-24 22-36 44-34-3 24-18 38-44 34Zm27 47c11-22 33-29 53-19-10 23-30 30-53 19Z" fill="#d6c49c" fill-opacity=".42" stroke="#dfd0ad" stroke-opacity=".5"/>
+          <path d="M92 566h416" stroke="#d8c8a4" stroke-opacity=".55" stroke-width="2"/>
+          <g filter="url(#bookShadow)">
+            <path d="M300 458c-68-47-130-52-192-33v138c67-15 129-9 192 30Z" fill="url(#leftPage)" stroke="#c6b58e" stroke-width="2"/>
+            <path d="M300 458c67-47 129-52 192-33v138c-67-15-129-9-192 30Z" fill="url(#rightPage)" stroke="#c6b58e" stroke-width="2"/>
+            <path d="M300 458v135" stroke="#aa9978" stroke-width="2"/>
+            <path d="M135 449c57-12 107-4 145 17m-145 8c54-10 100-4 145 16m-145 7c53-9 96-3 145 15" fill="none" stroke="#9a927f" stroke-opacity=".5" stroke-width="2"/>
+            <path d="M465 449c-57-12-107-4-145 17m145 8c-54-10-100-4-145 16m145 7c-53-9-96-3-145 15" fill="none" stroke="#9a927f" stroke-opacity=".5" stroke-width="2"/>
+            <path d="M268 447c11 4 22 10 32 17 10-7 21-13 32-17" fill="none" stroke="#b89a67" stroke-width="2"/>
+          </g>
+          <text x="300" y="637" text-anchor="middle" fill="#e6d8b9" fill-opacity=".8" font-family="DM Mono, monospace" font-size="10" letter-spacing="3">READ DEEPLY · THINK CLEARLY</text>
+        </svg>
+        <aside class="learning-card">
+          <div class="learning-card-head">
+            <span>SAMPLE LEARNING PATH</span>
+            <span>↗</span>
+          </div>
+          <strong>Science<br>foundations</strong>
+          <div class="learning-progress"><span></span></div>
+          <div class="learning-meta"><b>68%</b><span>Example progress</span></div>
+        </aside>
+        <div class="week-card">
+          <span>EXAMPLE STREAK</span>
+          <strong>04 <small>day streak</small></strong>
+          <div class="streak-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+
+      <div class="hero-rail">
+        <div><strong>06</strong><span>Subject areas</span></div>
+        <div><strong>05</strong><span>Questions per quiz</span></div>
+        <div><strong>∞</strong><span>Learn at your pace</span></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <header class="section-header">
+        <p class="overline">01 — Our purpose</p>
+        <h2>Knowledge should feel<br><em>within reach.</em></h2>
+      </header>
+      <div class="about-layout">
+        <article class="manifesto">
+          <span class="manifesto-number">/ 01</span>
+          <p>Education changes lives. We help students build confidence, critical thinking, and problem-solving skills for the classroom and beyond.</p>
+        </article>
+        <div class="principles">
+          <article>
+            <span>V</span>
+            <div><p>Vision</p><h3>Every learner deserves the chance to reach their full potential.</h3></div>
+          </article>
+          <article class="mission-principle">
+            <span>M</span>
+            <div>
+              <p>Mission</p>
+              <h3>Make lifelong learning accessible to every student.</h3>
+              <ul class="mission-list">
+                <li>Deliver high-quality educational content</li>
+                <li>Encourage lifelong learning</li>
+                <li>Support learning with innovative technology</li>
+                <li>Build future-ready skills</li>
+                <li>Foster a supportive environment</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses" id="courses">
+      <header class="section-header course-header">
+        <div>
+          <p class="overline">02 — Learning catalogue</p>
+          <h2>Choose a direction.</h2>
+        </div>
+        <p>Every programme combines structured lessons, practical exercises, quizzes, and visible progress.</p>
+      </header>
+
+      <div class="course-list">
+        <article class="course-row">
+          <span class="course-number">01</span>
+          <div class="course-icon math">π</div>
+          <div class="course-title"><p>Mathematics</p><h3>Mathematics Mastery</h3></div>
+          <p class="course-description">Strengthen analytical and problem-solving skills.</p>
+          <span class="course-duration">Self-paced</span>
+          <button class="course-open" type="button" aria-label="Open Mathematics Mastery course details">↗</button>
+        </article>
+        <article class="course-row">
+          <span class="course-number">02</span>
+          <div class="course-icon english">A<span>a</span></div>
+          <div class="course-title"><p>Languages</p><h3>English Communication</h3></div>
+          <p class="course-description">Improve speaking, writing, grammar, and comprehension.</p>
+          <span class="course-duration">Self-paced</span>
+          <button class="course-open" type="button" aria-label="Open English Communication course details">↗</button>
+        </article>
+        <article class="course-row">
+          <span class="course-number">03</span>
+          <div class="course-icon science">⌬</div>
+          <div class="course-title"><p>Science</p><h3>Science Excellence</h3></div>
+          <p class="course-description">Understand scientific concepts through engaging lessons.</p>
+          <span class="course-duration">Self-paced</span>
+          <button class="course-open" type="button" aria-label="Open Science Excellence course details">↗</button>
+        </article>
+        <article class="course-row">
+          <span class="course-number">04</span>
+          <div class="course-icon technology">&lt;/&gt;</div>
+          <div class="course-title"><p>Technology</p><h3>Computer Science</h3></div>
+          <p class="course-description">Learn programming, technology, and digital skills.</p>
+          <span class="course-duration">Self-paced</span>
+          <button class="course-open" type="button" aria-label="Open Computer Science course details">↗</button>
+        </article>
+        <article class="course-row">
+          <span class="course-number">05</span>
+          <div class="course-icon knowledge">?</div>
+          <div class="course-title"><p>General studies</p><h3>General Knowledge</h3></div>
+          <p class="course-description">Expand awareness and develop critical thinking.</p>
+          <span class="course-duration">Self-paced</span>
+          <button class="course-open" type="button" aria-label="Open General Knowledge course details">↗</button>
+        </article>
+        <article class="course-row">
+          <span class="course-number">06</span>
+          <div class="course-icon career">↗</div>
+          <div class="course-title"><p>Career</p><h3>Professional Development</h3></div>
+          <p class="course-description">Build practical skills that prepare you for the workplace.</p>
+          <span class="course-duration">Self-paced</span>
+          <button class="course-open" type="button" aria-label="Open Professional Development course details">↗</button>
+        </article>
+      </div>
+
+      <div class="course-benefits">
+        <span>Structured lessons</span><i></i>
+        <span>Practical exercises</span><i></i>
+        <span>Downloadable resources</span><i></i>
+        <span>Section quizzes</span><i></i>
+        <span>Progress tracking</span><i></i>
+        <span>Completion certificates</span>
+      </div>
+    </section>
+
+    <dialog class="course-dialog" id="courseDialog" aria-labelledby="courseDialogTitle" aria-describedby="courseDialogDescription">
+      <div class="dialog-topline">
+        <p class="dialog-category" id="courseDialogCategory">COURSE PREVIEW</p>
+        <button class="dialog-close" id="courseDialogClose" type="button" aria-label="Close course details">×</button>
+      </div>
+      <h2 id="courseDialogTitle"></h2>
+      <p class="dialog-description" id="courseDialogDescription"></p>
+      <div class="dialog-facts">
+        <div><span>Study pace</span><strong id="courseDialogLessons"></strong></div>
+        <div><span>Learning format</span><strong>Lessons + practice</strong></div>
+      </div>
+      <div class="dialog-includes">
+        <p>Designed for steady progress</p>
+        <ul>
+          <li>Clear, structured lessons</li>
+          <li>Practical examples and exercises</li>
+          <li>Section quizzes and progress tracking</li>
+        </ul>
+      </div>
+      <div class="dialog-actions">
+        <a class="action-primary" id="courseDialogQuiz" href="#quiz">Try the sample assessment <span>→</span></a>
+        <button class="text-action" id="courseDialogDone" type="button">Back to courses</button>
+      </div>
+    </dialog>
+
+    <section class="quiz" id="quiz">
+      <header class="section-header quiz-heading">
+        <p class="overline">03 — Knowledge check</p>
+        <h2>Test what<br><em>you know.</em></h2>
+      </header>
+
+      <div class="quiz-workspace">
+        <aside class="quiz-sidebar">
+          <span class="quiz-status">QUIZ 001</span>
+          <strong>General<br>Assessment</strong>
+          <div class="quiz-spec"><span><b>5</b>Questions</span><span><b>~3</b>Minutes</span></div>
+          <p>Choose one answer for every question.</p>
+        </aside>
+
+        <div class="quiz-panel" id="quizPanel">
+          <div class="quiz-start" id="quizStart">
+            <span class="question-mark">?</span>
+            <p>Ready when you are</p>
+            <h3>Put your knowledge to work.</h3>
+            <button class="action-primary" id="startQuiz" type="button">Start quiz <span>→</span></button>
+          </div>
+
+          <div class="quiz-game" id="quizGame" hidden>
+            <div class="quiz-progress-meta"><span id="questionCount">01 / 05</span><span id="progressPercent">20%</span></div>
+            <div class="quiz-progress"><span id="progressBar"></span></div>
+            <h3 id="questionText"></h3>
+            <div class="answer-list" id="answerList"></div>
+            <p class="answer-feedback" id="answerFeedback" aria-live="polite"></p>
+            <button class="quiz-next" id="nextQuestion" type="button" disabled>Next question <span>→</span></button>
+          </div>
+
+          <div class="quiz-result" id="quizResult" hidden>
+            <span class="result-kicker">Assessment complete</span>
+            <h3 id="performanceMessage">Excellent</h3>
+            <div class="result-score"><strong id="scorePercent">100%</strong><span>Final score</span></div>
+            <div class="result-grid">
+              <div><strong id="correctCount">5</strong><span>Correct</span></div>
+              <div><strong id="incorrectCount">0</strong><span>Incorrect</span></div>
+              <div><strong>5</strong><span>Total</span></div>
+            </div>
+            <button class="text-action" id="retakeQuiz" type="button">Retake assessment <span>↻</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-symbol">A<span></span></span><span class="brand-name">Acadamic</span></a>
+    <p>Learn with purpose.</p>
+    <nav><a href="#about">About</a><a href="#courses">Courses</a><a href="#quiz">Quiz</a></nav>
+  </footer>
+
+  <script>
+    const questions = [
+      { text: 'What is 12 × 8?', answers: ['86', '96', '108', '88'], correct: 1 },
+      { text: 'Which word is spelled correctly?', answers: ['Recieve', 'Receive', 'Recive', 'Receeve'], correct: 1 },
+      { text: 'What planet is known as the Red Planet?', answers: ['Venus', 'Jupiter', 'Mars', 'Mercury'], correct: 2 },
+      { text: 'What does HTML stand for?', answers: ['High Text Markup Language', 'HyperText Markup Language', 'Home Tool Markup Language', 'Hyperlink Text Mark Language'], correct: 1 },
+      { text: 'Which number is a prime number?', answers: ['9', '15', '21', '17'], correct: 3 },
+      { text: 'What is the capital of France?', answers: ['Rome', 'Madrid', 'Paris', 'Berlin'], correct: 2 },
+      { text: 'How many continents are there?', answers: ['5', '6', '7', '8'], correct: 2 },
+      { text: 'What gas do plants absorb from the atmosphere?', answers: ['Oxygen', 'Carbon dioxide', 'Nitrogen', 'Hydrogen'], correct: 1 },
+      { text: 'Which organ pumps blood around the body?', answers: ['Brain', 'Lungs', 'Heart', 'Kidney'], correct: 2 },
+      { text: 'What is the largest ocean on Earth?', answers: ['Atlantic', 'Indian', 'Pacific', 'Arctic'], correct: 2 },
+      { text: 'Who wrote Romeo and Juliet?', answers: ['Charles Dickens', 'William Shakespeare', 'Mark Twain', 'Jane Austen'], correct: 1 },
+      { text: 'What is H2O commonly called?', answers: ['Salt', 'Water', 'Oxygen', 'Hydrogen'], correct: 1 },
+      { text: 'How many sides does a triangle have?', answers: ['3', '4', '5', '6'], correct: 0 },
+      { text: 'Which is the fastest land animal?', answers: ['Lion', 'Horse', 'Cheetah', 'Leopard'], correct: 2 },
+      { text: 'What is 25% of 200?', answers: ['25', '40', '50', '75'], correct: 2 }
+    ];
+    const courseQuestions = {
+      Mathematics: [
+        { text: 'What is 12 × 8?', answers: ['86', '96', '108', '88'], correct: 1 },
+        { text: 'What is 144 divided by 12?', answers: ['10', '11', '12', '14'], correct: 2 },
+        { text: 'What is 25% of 200?', answers: ['25', '40', '50', '75'], correct: 2 },
+        { text: 'Which number is a prime number?', answers: ['9', '15', '21', '17'], correct: 3 },
+        { text: 'How many sides does a triangle have?', answers: ['3', '4', '5', '6'], correct: 0 },
+        { text: 'What is 7 squared?', answers: ['14', '49', '56', '77'], correct: 1 },
+        { text: 'What is the value of 5 × 0?', answers: ['0', '1', '5', '50'], correct: 0 },
+        { text: 'What is 20 minus 8?', answers: ['10', '12', '13', '14'], correct: 1 }
+      ],
+      Languages: [
+        { text: 'Which word is spelled correctly?', answers: ['Recieve', 'Receive', 'Recive', 'Receeve'], correct: 1 },
+        { text: 'Which word is a noun?', answers: ['Quickly', 'Beautiful', 'Book', 'Run'], correct: 2 },
+        { text: 'What is the opposite of "ancient"?', answers: ['Old', 'Modern', 'Historic', 'Early'], correct: 1 },
+        { text: 'Choose the correct sentence.', answers: ['She go to school.', 'She goes to school.', 'She going school.', 'She gone school.'], correct: 1 },
+        { text: 'What type of word is "happily"?', answers: ['Adjective', 'Noun', 'Adverb', 'Verb'], correct: 2 },
+        { text: 'Which word means the same as "large"?', answers: ['Small', 'Tiny', 'Big', 'Short'], correct: 2 },
+        { text: 'What is the past tense of "write"?', answers: ['Wrote', 'Written', 'Writing', 'Writes'], correct: 0 },
+        { text: 'Who wrote Romeo and Juliet?', answers: ['Charles Dickens', 'William Shakespeare', 'Mark Twain', 'Jane Austen'], correct: 1 }
+      ],
+      Science: [
+        { text: 'What planet is known as the Red Planet?', answers: ['Venus', 'Jupiter', 'Mars', 'Mercury'], correct: 2 },
+        { text: 'What gas do plants absorb from the atmosphere?', answers: ['Oxygen', 'Carbon dioxide', 'Nitrogen', 'Hydrogen'], correct: 1 },
+        { text: 'Which organ pumps blood around the body?', answers: ['Brain', 'Lungs', 'Heart', 'Kidney'], correct: 2 },
+        { text: 'What is H2O commonly called?', answers: ['Salt', 'Water', 'Oxygen', 'Hydrogen'], correct: 1 },
+        { text: 'Which is the largest planet?', answers: ['Earth', 'Mars', 'Jupiter', 'Saturn'], correct: 2 },
+        { text: 'Which force pulls objects toward Earth?', answers: ['Friction', 'Gravity', 'Magnetism', 'Electricity'], correct: 1 },
+        { text: 'What is the boiling point of water in Celsius?', answers: ['50°C', '75°C', '100°C', '120°C'], correct: 2 },
+        { text: 'Which part of a plant makes food?', answers: ['Root', 'Stem', 'Flower', 'Leaf'], correct: 3 }
+      ],
+      Technology: [
+        { text: 'What does HTML stand for?', answers: ['High Text Markup Language', 'HyperText Markup Language', 'Home Tool Markup Language', 'Hyperlink Text Mark Language'], correct: 1 },
+        { text: 'Which language adds styles to web pages?', answers: ['HTML', 'CSS', 'Python', 'SQL'], correct: 1 },
+        { text: 'What does CPU stand for?', answers: ['Central Processing Unit', 'Computer Personal Unit', 'Control Power Unit', 'Central Program Utility'], correct: 0 },
+        { text: 'Which device stores data permanently?', answers: ['RAM', 'CPU', 'Hard drive', 'Cache'], correct: 2 },
+        { text: 'What symbol starts a comment in JavaScript?', answers: ['//', '<!--', '#', '**'], correct: 0 },
+        { text: 'Which is an internet browser?', answers: ['Chrome', 'Excel', 'Photoshop', 'Zoom'], correct: 0 },
+        { text: 'What does Wi-Fi provide?', answers: ['Wireless networking', 'Printing', 'Battery power', 'Sound'], correct: 0 },
+        { text: 'Which file extension is used for JavaScript?', answers: ['.js', '.css', '.html', '.java'], correct: 0 }
+      ],
+      'General studies': [
+        { text: 'What is the capital of France?', answers: ['Rome', 'Madrid', 'Paris', 'Berlin'], correct: 2 },
+        { text: 'How many continents are there?', answers: ['5', '6', '7', '8'], correct: 2 },
+        { text: 'What is the largest ocean on Earth?', answers: ['Atlantic', 'Indian', 'Pacific', 'Arctic'], correct: 2 },
+        { text: 'Which is the fastest land animal?', answers: ['Lion', 'Horse', 'Cheetah', 'Leopard'], correct: 2 },
+        { text: 'Which country is known as the Land of the Rising Sun?', answers: ['China', 'Japan', 'Thailand', 'Korea'], correct: 1 },
+        { text: 'How many days are in a leap year?', answers: ['365', '366', '364', '360'], correct: 1 },
+        { text: 'Which is the longest river in the world?', answers: ['Amazon', 'Nile', 'Ganges', 'Thames'], correct: 1 },
+        { text: 'What currency is used in the United Kingdom?', answers: ['Euro', 'Dollar', 'Pound', 'Yen'], correct: 2 }
+      ],
+      Career: [
+        { text: 'What is the best way to prepare for a job interview?', answers: ['Ignore the role', 'Research the company', 'Arrive late', 'Avoid questions'], correct: 1 },
+        { text: 'What does a CV summarize?', answers: ['Hobbies only', 'Skills and experience', 'Daily schedule', 'Shopping list'], correct: 1 },
+        { text: 'Which skill helps teams work together?', answers: ['Communication', 'Isolation', 'Guessing', 'Avoidance'], correct: 0 },
+        { text: 'What is punctuality?', answers: ['Being on time', 'Working alone', 'Using technology', 'Taking breaks'], correct: 0 },
+        { text: 'A professional email should include what?', answers: ['A clear subject', 'Only emojis', 'No greeting', 'Random text'], correct: 0 },
+        { text: 'Which habit improves productivity?', answers: ['Prioritizing tasks', 'Procrastinating', 'Multitasking badly', 'Avoiding deadlines'], correct: 0 },
+        { text: 'What is teamwork?', answers: ['Working together', 'Working alone', 'Ignoring goals', 'Competing unfairly'], correct: 0 },
+        { text: 'What should you do after a mistake at work?', answers: ['Hide it', 'Learn and correct it', 'Blame others', 'Ignore feedback'], correct: 1 }
+      ]
+    };
+    let quizQuestions = [];
+    let previousQuestionTexts = [];
+    let currentQuizCategory = null;
+    let current = 0, score = 0, selected = null;
+    const startView = document.getElementById('quizStart');
+    const gameView = document.getElementById('quizGame');
+    const resultView = document.getElementById('quizResult');
+    const answerList = document.getElementById('answerList');
+    const nextButton = document.getElementById('nextQuestion');
+    const courseDialog = document.getElementById('courseDialog');
+    const courseDialogClose = document.getElementById('courseDialogClose');
+    let lastCourseTrigger = null;
+    let followingCourseAssessment = false;
+
+    document.querySelectorAll('.course-open').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.course-row');
+        lastCourseTrigger = button;
+        currentQuizCategory = card.querySelector('.course-title p').textContent;
+        document.getElementById('courseDialogCategory').textContent =
+          card.querySelector('.course-title p').textContent;
+        document.getElementById('courseDialogTitle').textContent =
+          card.querySelector('.course-title h3').textContent;
+        document.getElementById('courseDialogDescription').textContent =
+          card.querySelector('.course-description').textContent;
+        document.getElementById('courseDialogLessons').textContent =
+          card.querySelector('.course-duration').textContent;
+        courseDialog.showModal();
+        courseDialogClose.focus();
+      });
+    });
+
+    function closeCourseDialog() {
+      if (courseDialog.open) courseDialog.close();
+    }
+    courseDialogClose.addEventListener('click', closeCourseDialog);
+    document.getElementById('courseDialogDone').addEventListener('click', closeCourseDialog);
+    document.getElementById('courseDialogQuiz').addEventListener('click', () => {
+      followingCourseAssessment = true;
+      closeCourseDialog();
+      previousQuestionTexts = [];
+      document.querySelector('.quiz-sidebar > strong').innerHTML =
+        `${currentQuizCategory}<br>Assessment`;
+      startQuiz();
+    });
+    courseDialog.addEventListener('cancel', event => {
+      event.preventDefault();
+      closeCourseDialog();
+    });
+    courseDialog.addEventListener('click', event => {
+      if (event.target === courseDialog) closeCourseDialog();
+    });
+    courseDialog.addEventListener('close', () => {
+      if (followingCourseAssessment) {
+        followingCourseAssessment = false;
+      } else if (lastCourseTrigger) {
+        lastCourseTrigger.focus();
+      }
+    });
+
+    function shuffled(items) {
+      const copy = [...items];
+      for (let index = copy.length - 1; index > 0; index--) {
+        const randomIndex = Math.floor(Math.random() * (index + 1));
+        [copy[index], copy[randomIndex]] = [copy[randomIndex], copy[index]];
+      }
+      return copy;
+    }
+
+    function startQuiz() {
+      current = 0; score = 0; selected = null;
+      const questionPool = currentQuizCategory
+        ? courseQuestions[currentQuizCategory]
+        : questions;
+      let availableQuestions = questionPool.filter(question =>
+        !previousQuestionTexts.includes(question.text)
+      );
+      if (availableQuestions.length < 5) availableQuestions = shuffled(questionPool);
+
+      quizQuestions = shuffled(availableQuestions).slice(0, 5).map(question => {
+        const randomizedAnswers = shuffled(question.answers);
+        return {
+          text: question.text,
+          answers: randomizedAnswers,
+          correct: randomizedAnswers.indexOf(question.answers[question.correct])
+        };
+      });
+      previousQuestionTexts = quizQuestions.map(question => question.text);
+      startView.hidden = true; resultView.hidden = true; gameView.hidden = false;
+      renderQuestion();
+    }
+    function renderQuestion() {
+      const question = quizQuestions[current];
+      selected = null; nextButton.disabled = true;
+      document.getElementById('answerFeedback').textContent = '';
+      document.getElementById('answerFeedback').className = 'answer-feedback';
+      document.getElementById('questionCount').textContent = `${String(current + 1).padStart(2, '0')} / 05`;
+      document.getElementById('progressPercent').textContent = `${((current + 1) / 5) * 100}%`;
+      document.getElementById('progressBar').style.width = `${((current + 1) / 5) * 100}%`;
+      document.getElementById('questionText').textContent = question.text;
+      answerList.innerHTML = '';
+      question.answers.forEach((answer, index) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'answer-option';
+        button.innerHTML = `<span>${String.fromCharCode(65 + index)}</span><strong>${answer}</strong>`;
+        button.addEventListener('click', () => {
+          selected = index;
+          const feedback = document.getElementById('answerFeedback');
+          answerList.querySelectorAll('button').forEach((option, optionIndex) => {
+            option.classList.remove('selected', 'correct', 'incorrect');
+            option.disabled = true;
+          });
+          button.classList.add('selected');
+          if (index === question.correct) {
+            button.classList.add('correct');
+          } else {
+            button.classList.add('incorrect');
+          }
+          feedback.textContent = index === question.correct
+            ? 'Correct — well done.'
+            : 'Not quite. Try the next question.';
+          feedback.className = `answer-feedback ${index === question.correct ? 'is-correct' : 'is-incorrect'}`;
+          nextButton.disabled = false;
+        });
+        answerList.appendChild(button);
+      });
+      nextButton.innerHTML = current === 4 ? 'View result <span>→</span>' : 'Next question <span>→</span>';
+    }
+    function showResult() {
+      gameView.hidden = true; resultView.hidden = false;
+      const percentage = (score / 5) * 100;
+      document.getElementById('scorePercent').textContent = `${percentage}%`;
+      document.getElementById('correctCount').textContent = score;
+      document.getElementById('incorrectCount').textContent = 5 - score;
+      document.getElementById('performanceMessage').textContent =
+        percentage >= 80 ? 'Excellent' : percentage >= 50 ? 'Good progress' : 'Keep building';
+    }
+    document.getElementById('startQuiz').addEventListener('click', () => {
+      currentQuizCategory = null;
+      previousQuestionTexts = [];
+      document.querySelector('.quiz-sidebar > strong').innerHTML =
+        'General<br>Assessment';
+      startQuiz();
+    });
+    document.getElementById('retakeQuiz').addEventListener('click', startQuiz);
+    nextButton.addEventListener('click', () => {
+      if (selected === quizQuestions[current].correct) score++;
+      if (current < 4) { current++; renderQuestion(); } else showResult();
+    });
+
+    const sections = [...document.querySelectorAll('main section[id]')];
+    const navLinks = [...document.querySelectorAll('.nav a')];
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    menuToggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open);
+      menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      menuToggle.textContent = open ? '×' : '☰';
+    });
+    navLinks.forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation');
+      menuToggle.textContent = '☰';
+    }));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+        }
+      });
+    }, { threshold: .35 });
+    sections.forEach(section => observer.observe(section));
+
+    const topbar = document.querySelector('.topbar');
+    const updateTopbar = () => topbar.classList.toggle('is-scrolled', window.scrollY > 24);
+    updateTopbar();
+    window.addEventListener('scroll', updateTopbar, { passive: true });
+
+    const revealTargets = document.querySelectorAll(
+      '.section-header, .manifesto, .principles article, .course-row, .quiz-workspace, .course-benefits'
+    );
+    revealTargets.forEach(target => target.classList.add('reveal-ready'));
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: .12, rootMargin: '0px 0px -40px' });
+    revealTargets.forEach(target => revealObserver.observe(target));
+  </script>
+</body>
+</html>
